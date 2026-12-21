@@ -32,7 +32,7 @@
 </style>
 
 <nav align="left">
-	<a href="portfolio.md"><strong>✦ Explore my portfolio</strong></a> ·
+	<a href="portfolio.md?raw=1"><strong>✦ Explore my portfolio</strong></a> ·
 	<a href="https://github.com/devyani-chowdhury"><strong>✦ View my GitHub</strong></a> ·
 	<a href="https://github.com/devyani-chowdhury/devyani-chowdhury.github.io"><strong>✦ Browse this repository</strong></a>
 </nav>
@@ -41,13 +41,10 @@
 
 <img src="TheDevWays_Main.jpg" alt="Bright cyan neon script spells The Dev Ways across a dark blue grid, flanked by outlined code brackets and circuit-style nodes, with a modern, energetic technology theme" width="400" style="border: 3px solid #79c0ff; border-radius: 12px; box-shadow: 0 0 16px rgba(121, 192, 255, 0.6);">
 
-# TheDevWays
-
-### Delivering Human readable quality code since 2016
+<h1>TheDevWays</h1>
+<h2>Delivering Human readable quality code since 2016</h2>
 
 </div>
-
----
 
 ## 👋 Welcome
 

@@ -8,9 +8,12 @@
 		background-size: cover;
 		background-attachment: fixed;
 	}
+	table, table th, table td {
+		background-color: transparent !important;
+		color: #e6edf3 !important;
+	}
 </style>
     
-<div align="center">
 
 # 👋 Hi, I'm Devyani Chowdhury
 
@@ -23,7 +26,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-devyani--chowdhury-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/devyani-chowdhury)
 [![Email](https://img.shields.io/badge/Email-devvichow%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devvichow@gmail.com)
 
-</div>
 
 ---
 
