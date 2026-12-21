@@ -32,7 +32,7 @@
 </style>
 
 <nav align="left">
-	<a href="index.md"><strong>✦ Explore my portfolio</strong></a> ·
+	<a href="portfolio.md"><strong>✦ Explore my portfolio</strong></a> ·
 	<a href="https://github.com/devyani-chowdhury"><strong>✦ View my GitHub</strong></a> ·
 	<a href="https://github.com/devyani-chowdhury/devyani-chowdhury.github.io"><strong>✦ Browse this repository</strong></a>
 </nav>
@@ -57,7 +57,7 @@ I’m Devyani Chowdhury, a developer turning ideas into useful, thoughtful digit
 
 Discover projects, experiments, and case studies across development and design.
 
-**[View portfolio →](index.md)**
+**[View portfolio →](portfolio.md)**
 
 ## 🛠️ Services & Offerings
 
@@ -73,13 +73,13 @@ Discover projects, experiments, and case studies across development and design.
 
 - [GitHub Profile](https://github.com/devyani-chowdhury)
 - [Source Repository](https://github.com/devyani-chowdhury/devyani-chowdhury.github.io)
-- [Project Portfolio](index.md)
-- [Developer Services](index.md#services)
+- [Project Portfolio](portfolio.md)
+- [Developer Services](portfolio.md#services)
 - [Get in Touch](mailto:devyani@example.com)
 
 ## 📂 Featured Projects
 
-More projects and detailed case studies are available in the [portfolio](index.md).
+More projects and detailed case studies are available in the [portfolio](portfolio.md).
 
 ## 🤝 Work With Me
 

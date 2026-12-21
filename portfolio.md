@@ -1,3 +1,15 @@
+<style>
+	body {
+		color: #e6edf3;
+		background-color: #0d1117;
+		background-image: url("TheDevWays_BG.jpg");
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+		background-attachment: fixed;
+	}
+</style>
+    
 <div align="center">
 
 # 👋 Hi, I'm Devyani Chowdhury
