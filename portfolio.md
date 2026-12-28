@@ -1,8 +1,8 @@
 <style>
 	body {
-		color: #e6edf3;
-		background-color: #0d1117;
-		background-image: url("TheDevWays_BG.jpg");
+		background-color: #e6edf3;
+		color: #0d1117;
+		background-image: url("TheDevWays_BG_white.jpg");
 		background-position: center;
 		background-repeat: no-repeat;
 		background-size: cover;
@@ -10,7 +10,7 @@
 	}
 	table, table th, table td {
 		background-color: transparent !important;
-		color: #e6edf3 !important;
+		color: #0d1117 !important;
 	}
 </style>
     
@@ -157,7 +157,7 @@ I support women in tech, whether they are freshers, mid-career, or returning aft
 
 ---
 
-<div align="center">
+
 
 ## 📬 Let's Connect
 
@@ -168,4 +168,3 @@ I'm always happy to talk about distributed systems, AI-native engineering, and m
 
 <sub>Built with ❤️ and Markdown</sub>
 
-</div>
