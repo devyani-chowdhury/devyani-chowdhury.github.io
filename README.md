@@ -32,7 +32,7 @@
 </style>
 
 <nav align="left">
-	<a href="portfolio.md?raw=1"><strong>✦ Explore my portfolio</strong></a> ·
+	<a href="https://devyani-chowdhury.github.io/portfolio.html"><strong>✦ Explore my portfolio</strong></a> ·
 	<a href="https://github.com/devyani-chowdhury"><strong>✦ View my GitHub</strong></a> ·
 	<a href="https://github.com/devyani-chowdhury/devyani-chowdhury.github.io"><strong>✦ Browse this repository</strong></a>
 </nav>
